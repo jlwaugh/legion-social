@@ -1,0 +1,8 @@
+{
+  "name": "api-debug",
+  "command": "/api-debug",
+  "description": "Debug NearBlocks API using curl (rate limits, response times)",
+  "version": "1.0.0",
+  "tags": ["api", "nearblocks", "curl", "debug"],
+  "userInvocable": true
+}

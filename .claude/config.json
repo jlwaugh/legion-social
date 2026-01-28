@@ -1,0 +1,15 @@
+{
+  "version": "1.0.0",
+  "project": {
+    "name": "NEAR Legion Directory",
+    "type": "react-typescript-web3"
+  },
+  "contracts": {
+    "legion": "nearlegion.nfts.tg",
+    "initiate": "initiate.nearlegion.near"
+  },
+  "api": {
+    "proxy": "/api/nearblocks",
+    "pageSize": 250
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "name": "contract-query",
+  "command": "/contract-query",
+  "description": "Query NEAR contracts using near-cli-rs (Legion, Initiate NFTs)",
+  "version": "1.0.0",
+  "tags": ["near", "contract", "nft", "cli"],
+  "userInvocable": true
+}
